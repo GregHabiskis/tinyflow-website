@@ -5,6 +5,7 @@ import DownloadButton from './DownloadButton.astro'
 import site from '../../content/site.json'
 
 const navHref = (href: string) => href.startsWith('#') ? `/${href}` : href
+const repository = site.footer.find(({ href }) => href.startsWith('https://github.com/'))
 ---
 
 <header class="site-header">
@@ -13,7 +14,10 @@ const navHref = (href: string) => href.startsWith('#') ? `/${href}` : href
     <nav class="header-nav" aria-label={site.menuLabel}>
       {site.nav.map(({ label, href }) => <a href={navHref(href)}>{label}</a>)}
     </nav>
-    <div class="header-action"><DownloadButton compact /></div>
+    <div class="header-action">
+      {repository && <a class="repo-button" href={repository.href}>{repository.label}</a>}
+      <DownloadButton compact />
+    </div>
     <details class="mobile-nav">
       <summary aria-label={site.menuLabel}>
         <Menu className="menu-open-icon" size={22} aria-hidden="true" />
