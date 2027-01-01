@@ -1,0 +1,16 @@
+---
+import { ArrowDownToLine } from 'lucide-react'
+import { buttonVariants } from './ui/button'
+import site from '../../content/site.json'
+
+interface Props {
+  compact?: boolean
+}
+
+const { compact = false } = Astro.props
+---
+
+<a href={site.ctaHref} class:list={[buttonVariants({ size: compact ? 'sm' : 'lg' }), 'download-button', { 'download-button--compact': compact }]}>
+  <ArrowDownToLine aria-hidden="true" />
+  {site.cta}
+</a>

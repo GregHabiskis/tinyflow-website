@@ -1,0 +1,151 @@
+---
+import { ArrowDownToLine, ChevronDown, Pause, Play } from 'lucide-react'
+import SiteLayout from '../layouts/SiteLayout.astro'
+import DownloadButton from '../components/DownloadButton.astro'
+import PlatformIcon from '../components/PlatformIcon.astro'
+import SignalArt from '../components/SignalArt.astro'
+import site from '../../content/site.json'
+
+const platforms = site.downloads.filter(({ platform }, i, downloads) =>
+  downloads.findIndex((item) => item.platform === platform) === i
+)
+---
+
+<SiteLayout title={site.title} description={site.description}>
+  <main id="main-content">
+    <section class="hero site-container" aria-labelledby="hero-title">
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <h1 id="hero-title">{site.headline}</h1>
+          <p>{site.intro}</p>
+          <DownloadButton />
+          <ul class="platform-shortcuts">
+            {platforms.map(({ platform, href, label }) => (
+              <li>
+                <a href={href} aria-label={label}>
+                  <PlatformIcon platform={platform} size={16} />
+                  <span>{platform}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="hero-showcase">
+          <SignalArt />
+          <figure class="demo-frame">
+            {site.heroVideo ? (
+              <>
+                <video src={site.heroVideo} poster={site.heroImage} aria-label={site.heroAlt}
+                  width="444" height="912" muted playsinline loop preload="none" controls></video>
+                <button type="button" hidden data-play={site.playLabel} data-pause={site.pauseLabel}
+                  aria-label={site.playLabel}>
+                  <Play size={18} aria-hidden="true" />
+                  <Pause size={18} aria-hidden="true" />
+                </button>
+              </>
+            ) : <img src={site.heroImage} alt={site.heroAlt} fetchpriority="high" />}
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section site-container" aria-labelledby="features-title">
+      <h2 id="features-title" class="section-heading">{site.featuresTitle}</h2>
+      <div class="features-grid">
+        {site.features.map(({ title, body, image, alt }) => (
+          <article class="feature-card">
+            <div class="feature-copy">
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </div>
+            <figure class="feature-image">
+              <img src={image} alt={alt} loading="lazy" decoding="async" />
+            </figure>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section site-container" aria-labelledby="stats-title">
+      <div class="stats-panel">
+        <h2 id="stats-title" class="section-heading">{site.statsTitle}</h2>
+        <dl class="stat-list">
+          {site.stats.map(({ value, label }) => (
+            <div class="stat">
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+        {site.statsNote && <p class="stats-note">{site.statsNote}</p>}
+      </div>
+    </section>
+
+    <section id="downloads" class="section site-container split-section" aria-labelledby="downloads-title">
+      <div class="section-copy">
+        <h2 id="downloads-title">{site.downloadsTitle}</h2>
+        <p>{site.downloadsIntro}</p>
+      </div>
+      <ul class="download-list">
+        {site.downloads.map(({ label, platform, detail, href }) => (
+          <li>
+            <a href={href} class="download-link">
+              <span class="platform-tile"><PlatformIcon platform={platform} /></span>
+              <span class="download-info">
+                <span class="download-label">{label}</span>
+                <span class="download-detail">{detail}</span>
+              </span>
+              <ArrowDownToLine className="download-arrow" size={20} strokeWidth={1.7} aria-hidden="true" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="faq" class="section site-container split-section" aria-labelledby="faq-title">
+      <div class="section-copy">
+        <h2 id="faq-title">{site.faqTitle}</h2>
+      </div>
+      <div class="faq-list">
+        {site.faqs.map(({ question, answer }) => (
+          <details name="faq">
+            <summary>
+              {question}
+              <ChevronDown size={19} strokeWidth={1.7} aria-hidden="true" />
+            </summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="section site-container closing-section" aria-labelledby="closing-title">
+      <div class="closing-panel">
+        <SignalArt />
+        <div class="closing-copy">
+          <h2 id="closing-title">{site.closingTitle}</h2>
+          <p>{site.closingText}</p>
+          <DownloadButton />
+        </div>
+      </div>
+    </section>
+  </main>
+</SiteLayout>
+
+<script>
+  const demo = document.querySelector<HTMLVideoElement>('.demo-frame video')
+  const button = document.querySelector<HTMLButtonElement>('.demo-frame button')
+  if (demo && button) {
+    demo.controls = false
+    button.hidden = false
+    const sync = () => {
+      button.classList.toggle('playing', !demo.paused)
+      button.ariaLabel = (demo.paused ? button.dataset.play : button.dataset.pause)!
+    }
+    const play = () => demo.play().catch(sync)
+    demo.addEventListener('play', sync)
+    demo.addEventListener('pause', sync)
+    button.addEventListener('click', () => demo.paused ? play() : demo.pause())
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) play()
+  }
+</script>

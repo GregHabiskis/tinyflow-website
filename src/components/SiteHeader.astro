@@ -1,0 +1,47 @@
+---
+import { Menu, X } from 'lucide-react'
+import Brand from './Brand.astro'
+import DownloadButton from './DownloadButton.astro'
+import site from '../../content/site.json'
+
+const navHref = (href: string) => href.startsWith('#') ? `/${href}` : href
+---
+
+<header class="site-header">
+  <div class="site-container header-inner">
+    <Brand />
+    <nav class="header-nav" aria-label={site.menuLabel}>
+      {site.nav.map(({ label, href }) => <a href={navHref(href)}>{label}</a>)}
+    </nav>
+    <div class="header-action"><DownloadButton compact /></div>
+    <details class="mobile-nav">
+      <summary aria-label={site.menuLabel}>
+        <Menu className="menu-open-icon" size={22} aria-hidden="true" />
+        <X className="menu-close-icon" size={22} aria-hidden="true" />
+      </summary>
+      <nav class="mobile-menu" aria-label={site.menuLabel}>
+        {site.nav.map(({ label, href }) => <a href={navHref(href)}>{label}</a>)}
+        <DownloadButton compact />
+      </nav>
+    </details>
+  </div>
+</header>
+
+<script>
+  for (const details of document.querySelectorAll<HTMLDetailsElement>('.mobile-nav')) {
+    details.addEventListener('click', (event) => {
+      if (event.target instanceof Element && event.target.closest('a')) details.open = false
+    })
+    details.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && details.open) {
+        details.open = false
+        details.querySelector('summary')?.focus()
+      }
+    })
+    document.addEventListener('click', (event) => {
+      if (details.open && event.target instanceof Node && !details.contains(event.target)) {
+        details.open = false
+      }
+    })
+  }
+</script>

@@ -1,0 +1,13 @@
+---
+import { Bot, PanelsTopLeft, Terminal } from 'lucide-react'
+
+interface Props {
+  platform: string
+  size?: number
+}
+
+const { platform, size = 19 } = Astro.props
+const Icon = platform === 'android' ? Bot : platform === 'windows' ? PanelsTopLeft : Terminal
+---
+
+<Icon size={size} strokeWidth={1.7} aria-hidden="true" />

@@ -1,0 +1,69 @@
+{
+  "brand": "TinyFlow",
+  "logo": "/media/logo.png",
+  "title": "TinyFlow — Free offline voice typing for Android, Windows and Linux",
+  "description": "Dictate messages, notes and documents on your device. TinyFlow is free, open source and works offline after language setup.",
+  "headline": "Type with your voice.",
+  "intro": "Put your cursor where you want the words, then speak. TinyFlow turns speech into text right on your device, even offline.",
+  "cta": "Download for free",
+  "ctaHref": "/#downloads",
+  "menuLabel": "Menu",
+  "nav": [
+    { "label": "How it works", "href": "/#features" },
+    { "label": "FAQ", "href": "/#faq" },
+    { "label": "About", "href": "/about/" }
+  ],
+  "footer": [
+    { "label": "GitHub", "href": "https://github.com/apowaf/TinyFlow" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Terms of Service", "href": "/terms/" },
+    { "label": "Privacy Policy", "href": "/privacy/" }
+  ],
+  "heroImage": "/media/dictation.webp",
+  "heroVideo": "/media/dictation.mp4",
+  "heroAlt": "TinyFlow’s floating microphone turns speech into a chat reply above the Android keyboard.",
+  "playLabel": "Play dictation demo",
+  "pauseLabel": "Pause dictation demo",
+  "featuresTitle": "From speech to text, right where you type.",
+  "features": [
+    {
+      "title": "Keep your keyboard",
+      "body": "Tap the mic on Android or use a desktop shortcut. Dictate a reply, a search or a whole paragraph without switching apps.",
+      "image": "/media/bubble.webp",
+      "alt": "TinyFlow’s floating microphone above an Android keyboard"
+    },
+    {
+      "title": "Speak your language",
+      "body": "Choose from 94 languages, dialects and scripts. Download a language pack once, then use it anywhere, even in airplane mode.",
+      "image": "/media/languages.webp",
+      "alt": "Offline language packs in TinyFlow’s Android language picker"
+    }
+  ],
+  "statsTitle": "Light on your system",
+  "statsNote": "One idle Linux installation, including the tray and AppImage mount. Memory is proportional (PSS); CPU was sampled over 10 seconds. Dictation uses more resources.",
+  "stats": [
+    { "value": "5.7 MiB", "label": "RAM at idle" },
+    { "value": "2.7 MiB", "label": "Swap at idle" },
+    { "value": "0.0%", "label": "CPU at idle" }
+  ],
+  "downloadsTitle": "Download TinyFlow",
+  "downloadsIntro": "Free and open source. No account, subscription or word limit.",
+  "downloads": [
+    { "label": "Android", "platform": "android", "detail": "Android 9+ · ARM64 · Persistent bubble on Android 13+", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow.apk" },
+    { "label": "Android Lite", "platform": "android", "detail": "Android 9+ · ARM64 · No accessibility service", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-Lite.apk" },
+    { "label": "Windows", "platform": "windows", "detail": "Windows 10 (1607+) or 11 · x64 · Unsigned installer", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-Setup.exe" },
+    { "label": "Linux", "platform": "linux", "detail": "Niri on Wayland · x86-64 · AppImage", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-x86_64.AppImage" }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqs": [
+    { "question": "Is TinyFlow really free?", "answer": "Yes. You can dictate as much as you like without creating an account or paying for a subscription. The source code is on GitHub." },
+    { "question": "Where can I dictate?", "answer": "TinyFlow works in most places you can type, from chats and emails to documents and search boxes. Keep the same field focused until insertion finishes. Password fields, custom editors and some protected windows may block input." },
+    { "question": "What if there’s no text field?", "answer": "On Android, start from Quick Settings and confirm to copy the text to your clipboard. If a field misses your words, check Last dictation within two minutes. On desktop, TinyFlow offers a copy option when it can’t verify the destination. It won’t always detect an unfocused field." },
+    { "question": "Does my voice leave my device?", "answer": "No. TinyFlow processes speech locally and doesn’t save audio recordings. You’ll need a connection to download additional language packs, but not to dictate with an installed pack." },
+    { "question": "Can I switch languages?", "answer": "Yes. Install the languages you use and switch from the recording controls. On Android, you can also set up automatic detection between installed languages." },
+    { "question": "Which Android version should I choose?", "answer": "Choose Lite for the keyboard mic and Quick Settings. Choose the full app if you also want the persistent floating microphone on Android 13 or later. Both editions use the same offline recognition." },
+    { "question": "How do I start dictating on desktop?", "answer": "On Windows, press Alt + Space. On Linux, make the AppImage executable, launch it and bind a Niri shortcut to run the AppImage with --toggle. Focus a text field, press your shortcut, wait for the waveform and speak. Press again to insert the text." }
+  ],
+  "closingTitle": "Try it in your next message.",
+  "closingText": "Start with a few words. Your keyboard is still there when you need it."
+}

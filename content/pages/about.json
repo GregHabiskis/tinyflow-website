@@ -1,0 +1,9 @@
+{
+  "title": "About TinyFlow",
+  "description": "Why TinyFlow brings free, offline voice typing to the apps you already use.",
+  "sections": [
+    { "heading": "A microphone beside your keyboard", "body": "Sometimes it’s easier to say what you mean than to type it. TinyFlow lets you speak a reply, jot down an idea or draft a document in the app you already have open." },
+    { "heading": "Built for offline use", "body": "TinyFlow uses compact speech models to recognize your words and add punctuation on your own device. Once your language pack is installed, you can keep dictating without a connection." },
+    { "heading": "Free and open source", "body": "TinyFlow is maintained by apowaf and contributors. The Android, Windows and Linux builds, source code and setup instructions are available on GitHub. You don’t need an account to use the app." }
+  ]
+}

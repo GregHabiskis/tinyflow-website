@@ -1,0 +1,30 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro'
+import about from '../../content/pages/about.json'
+import terms from '../../content/pages/terms.json'
+import privacy from '../../content/pages/privacy.json'
+
+export function getStaticPaths() {
+  return Object.entries({ about, terms, privacy }).map(([page, copy]) => ({
+    params: { page },
+    props: { copy },
+  }))
+}
+
+const { copy } = Astro.props
+---
+
+<SiteLayout title={copy.title} description={copy.description}>
+  <main id="main-content" class="site-container">
+    <article class="text-page">
+      <h1>{copy.title}</h1>
+      <p class="page-description">{copy.description}</p>
+      {copy.sections.map(({ heading, body }) => (
+        <section>
+          <h2>{heading}</h2>
+          {body.split(/\n\s*\n/).map((paragraph) => <p>{paragraph}</p>)}
+        </section>
+      ))}
+    </article>
+  </main>
+</SiteLayout>

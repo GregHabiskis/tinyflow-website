@@ -1,0 +1,10 @@
+{
+  "title": "Terms of Service",
+  "description": "Terms for this website and information about TinyFlow’s open-source license.",
+  "sections": [
+    { "heading": "Using this website", "body": "This site provides information about TinyFlow and links to builds published by the project on GitHub. Use the site lawfully and respect other people’s privacy and rights when dictating." },
+    { "heading": "Software license", "body": "TinyFlow is free software under the GNU General Public License, version 3 or later. The license included with the source code governs use, modification and redistribution of the software. Models and third-party components have their own licenses. These terms do not limit your rights under those licenses." },
+    { "heading": "Check your transcript", "body": "Speech recognition can make mistakes, and text may be inserted into the wrong field if focus changes. Review the result before sending it or relying on it for important decisions." },
+    { "heading": "Availability and warranties", "body": "The site is provided as available, without guarantees of uninterrupted access or compatibility with every device. External downloads are controlled by their publishers. Nothing here excludes rights or protections that cannot be waived under applicable law." }
+  ]
+}

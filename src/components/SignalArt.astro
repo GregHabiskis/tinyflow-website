@@ -1,0 +1,26 @@
+---
+interface Props {
+  class?: string
+}
+const { class: className } = Astro.props
+---
+
+<svg
+  class:list={['signal-art', className]}
+  viewBox="0 0 1200 620"
+  fill="none"
+  preserveAspectRatio="xMidYMid slice"
+  aria-hidden="true"
+  focusable="false"
+>
+  {Array.from({ length: 19 }, (_, i) => {
+    const rise = 9 * i
+    const bend = 11 * i
+    return <path
+      d={`M-100 ${560 + rise} C 140 ${555 + rise} 198 ${130 + bend} 431 ${130 + bend} S 680 ${496 - rise} 855 ${496 - rise} S 1055 ${212 - bend} 1320 ${217 - bend}`}
+      stroke="currentColor"
+      stroke-width="1"
+      vector-effect="non-scaling-stroke"
+    />
+  })}
+</svg>

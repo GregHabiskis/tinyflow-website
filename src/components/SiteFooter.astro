@@ -1,0 +1,13 @@
+---
+import Brand from './Brand.astro'
+import site from '../../content/site.json'
+---
+
+<footer class="site-footer">
+  <div class="site-container footer-inner">
+    <Brand />
+    <ul>
+      {site.footer.map(({ label, href }) => <li><a href={href.startsWith('#') ? `/${href}` : href}>{label}</a></li>)}
+    </ul>
+  </div>
+</footer>

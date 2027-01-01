@@ -1,0 +1,11 @@
+{
+  "title": "Privacy Policy",
+  "description": "How TinyFlow handles speech, transcripts, downloads and website visits.",
+  "sections": [
+    { "heading": "Your voice", "body": "TinyFlow uses your microphone for dictation. Speech recognition and punctuation run on your device. TinyFlow processes audio in memory and does not save audio files or upload recordings for transcription." },
+    { "heading": "Text and permissions", "body": "The full Android app can use an optional accessibility service to locate the active editor, position the microphone and insert text. Lite omits that service. Android can temporarily keep the last dictation in memory for up to two minutes for recovery." },
+    { "heading": "Other apps and the clipboard", "body": "When you insert or copy text, the receiving app or system clipboard handles it under its own settings. Clipboard history and sync services may keep copies. Check where your cursor is before dictating sensitive information." },
+    { "heading": "Network requests", "body": "Downloading the app or language models connects to the servers that distribute those files. Those providers can receive your IP address, the requested file and technical information about your connection." },
+    { "heading": "This website", "body": "The public pages do not require an account or use analytics trackers. The hosting provider may keep request logs for security and operation. Download and source links take you to GitHub, where GitHub’s privacy policy applies." }
+  ]
+}
