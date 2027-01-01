@@ -29,6 +29,8 @@ Downloads use GitHub’s `releases/latest/download/<filename>` redirects. Publis
 
 Connect the maintainer’s fork or copy to the chosen host. Use Node.js 24, pnpm, the repository root, build command `pnpm build` and output directory `dist`. Include dev dependencies during installation. No framework adapter is needed.
 
+Once the public domain is chosen, set `SITE_URL` to the full HTTPS origin in the build environment and rebuild. Each page then has an absolute canonical URL and Open Graph URLs. Leave it unset for local-only builds. The homepage generates SoftwareApplication metadata from the same TinaCMS content as the visible downloads and features.
+
 | Host | Settings |
 | --- | --- |
 | Vercel | Use the Astro preset with static output. |

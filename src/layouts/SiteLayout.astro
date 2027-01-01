@@ -11,6 +11,9 @@ interface Props {
 }
 
 const { title, description } = Astro.props
+const origin = Astro.site ?? import.meta.env.SITE_URL
+const canonical = origin && new URL(Astro.url.pathname, origin)
+const pageTitle = Astro.url.pathname === '/' || title.includes(site.brand) ? title : `${title} | ${site.brand}`
 ---
 
 <!doctype html>
@@ -21,10 +24,14 @@ const { title, description } = Astro.props
     <meta name="description" content={description} />
     <meta name="theme-color" content="#101110" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
+    {canonical && <link rel="canonical" href={canonical.href} />}
+    {canonical && <meta property="og:url" content={canonical.href} />}
+    {canonical && <meta property="og:image" content={new URL(site.logo, canonical).href} />}
+    <slot name="head" />
     <link rel="icon" href={site.logo} />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
   </head>
   <body>
     <SiteHeader />

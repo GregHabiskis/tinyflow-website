@@ -1,10 +1,10 @@
 {
   "brand": "TinyFlow",
   "logo": "/media/logo.png",
-  "title": "TinyFlow — Free offline voice typing for Android, Windows and Linux",
-  "description": "Dictate messages, notes and documents on your device. TinyFlow is free, open source and works offline after language setup.",
+  "title": "TinyFlow – Free Voice Typing App for Windows, Android & Linux",
+  "description": "Download TinyFlow, a free voice dictation app for Windows, Android and Linux. Turn speech into text offline in your favorite apps, with no account or subscription.",
   "headline": "Type with your voice.",
-  "intro": "Put your cursor where you want the words, then speak. TinyFlow turns speech into text right on your device, even offline.",
+  "intro": "TinyFlow is a free voice dictation app for Windows, Android and Linux. Speak to type messages, notes and documents, even offline.",
   "cta": "Download for free",
   "ctaHref": "/#downloads",
   "menuLabel": "Menu",
@@ -59,7 +59,7 @@
     { "value": "0.0%", "label": "CPU at idle" }
   ],
   "downloadsTitle": "Download TinyFlow",
-  "downloadsIntro": "Free and open source. No account, subscription or word limit.",
+  "downloadsIntro": "Choose your device to get the latest version of TinyFlow. It’s free and open source, with no account or word limit.",
   "downloads": [
     { "label": "Android", "platform": "android", "detail": "Android 9+ · ARM64 · Persistent bubble on Android 13+", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow.apk" },
     { "label": "Android Lite", "platform": "android", "detail": "Android 9+ · ARM64 · No accessibility service", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow-Lite.apk" },
@@ -73,8 +73,10 @@
     { "question": "What if there’s no text field?", "answer": "On Android, start from Quick Settings and confirm to copy the text to your clipboard. If a field misses your words, check Last dictation within two minutes. On desktop, TinyFlow offers a copy option when it can’t verify the destination. It won’t always detect an unfocused field." },
     { "question": "Does my voice leave my device?", "answer": "No. TinyFlow processes speech locally and doesn’t save audio recordings. You’ll need a connection to download additional language packs, but not to dictate with an installed pack." },
     { "question": "Can I switch languages?", "answer": "Yes. Install the languages you use and switch from the recording controls. On Android, you can also set up automatic detection between installed languages." },
-    { "question": "Which Android version should I choose?", "answer": "Choose Lite for the keyboard mic and Quick Settings. Choose the full app if you also want the persistent floating microphone on Android 13 or later. Both editions use the same offline recognition." },
-    { "question": "How do I start dictating on desktop?", "answer": "On Windows, press Alt + Space. On Linux, make the AppImage executable, launch it and bind a Niri shortcut to run the AppImage with --toggle. Focus a text field, press your shortcut, wait for the waveform and speak. Press again to insert the text." }
+    { "question": "How do I use voice typing on Windows?", "answer": "Install TinyFlow on a 64-bit Windows 10 or 11 PC. Click in a text field, press Alt + Space and wait for the waveform. Speak, then press Alt + Space again to insert your words. The installer includes English, so you can try offline dictation right away." },
+    { "question": "Which Android edition should I download?", "answer": "Both editions work on ARM64 phones running Android 9 or later. Choose Lite for the keyboard mic and Quick Settings without an accessibility service. Choose the full app if you also want a persistent floating microphone on Android 13 or later." },
+    { "question": "Does TinyFlow work on every Linux desktop?", "answer": "No. The Linux AppImage requires an x86-64 system running Niri on Wayland. Make the AppImage executable, launch it and bind a Niri shortcut to run it with --toggle. Focus a text field and press the shortcut once to start dictating and again to insert the text." },
+    { "question": "How do I choose the best voice typing app for my device?", "answer": "Try dictating the same short message in the apps you use most. Check how many corrections you need, whether punctuation reads naturally and whether the text lands where you expect. If you need offline access, repeat the test with the internet disconnected after installing your language pack." }
   ],
   "closingTitle": "Try it in your next message.",
   "closingText": "Start with a few words. Your keyboard is still there when you need it."

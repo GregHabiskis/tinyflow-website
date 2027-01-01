@@ -9,9 +9,22 @@ import site from '../../content/site.json'
 const platforms = site.downloads.filter(({ platform }, i, downloads) =>
   downloads.findIndex((item) => item.platform === platform) === i
 )
+const app = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: site.brand,
+  description: site.description,
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: platforms.map(({ label }) => label),
+  downloadUrl: site.downloads.map(({ href }) => href),
+  featureList: site.features.map(({ title }) => title),
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+}
 ---
 
 <SiteLayout title={site.title} description={site.description}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(app).replaceAll('<', '\\u003c')} />
   <main id="main-content">
     <section class="hero site-container" aria-labelledby="hero-title">
       <div class="hero-shell">
