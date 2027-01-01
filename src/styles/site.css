@@ -402,9 +402,9 @@ a.download-button--compact { min-height: 2.6rem; padding: .6rem .95rem; font-siz
     padding: 2.6rem clamp(1.6rem, 4.5vw, 4rem) 2.6rem clamp(1.6rem, 3vw, 2.5rem);
   }
   .hero-showcase::before {
-    inset: 0 0 0 -28%;
+    inset: 0 0 0 -50%;
+    mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / 12%) 19%, rgb(0 0 0 / 65%) 43%, black 65%);
     background:
-      linear-gradient(90deg, #191c18 0%, transparent 48%),
       radial-gradient(ellipse at 58% 102%, #83b269 0%, transparent 68%),
       radial-gradient(ellipse at 100% 54%, #406e51 0%, transparent 74%),
       linear-gradient(150deg, #191c18, #283c2b 62%, #365b3d);
@@ -413,9 +413,12 @@ a.download-button--compact { min-height: 2.6rem; padding: .6rem .95rem; font-siz
     inset: 0 0 0 -27%;
     width: 127%;
     height: 100%;
-    mask-image: linear-gradient(90deg, transparent 1%, #000 52%);
+    mask-image: linear-gradient(90deg, transparent 4%, rgb(0 0 0 / 30%) 29%, black 62%);
   }
   .demo-frame { width: min(100%, 15rem); }
+  .demo-frame video {
+    mask-image: linear-gradient(90deg, rgb(0 0 0 / 55%), rgb(0 0 0 / 94%) 9%, black 22%);
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

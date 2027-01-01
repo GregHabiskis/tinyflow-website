@@ -36,7 +36,7 @@ const platforms = site.downloads.filter(({ platform }, i, downloads) =>
             {site.heroVideo ? (
               <>
                 <video src={site.heroVideo} poster={site.heroImage} aria-label={site.heroAlt}
-                  width="444" height="912" muted playsinline loop preload="none" controls></video>
+                  width="444" height="912" autoplay muted playsinline loop controls></video>
                 <button type="button" hidden data-play={site.playLabel} data-pause={site.pauseLabel}
                   aria-label={site.playLabel}>
                   <Play size={18} aria-hidden="true" />
@@ -146,6 +146,13 @@ const platforms = site.downloads.filter(({ platform }, i, downloads) =>
     demo.addEventListener('play', sync)
     demo.addEventListener('pause', sync)
     button.addEventListener('click', () => demo.paused ? play() : demo.pause())
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) play()
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      demo.autoplay = false
+      demo.pause()
+    } else {
+      demo.muted = true
+      play()
+    }
+    sync()
   }
 </script>
