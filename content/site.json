@@ -37,6 +37,18 @@
       "body": "Choose from 94 languages, dialects and scripts. Download a language pack once, then use it anywhere, even in airplane mode.",
       "image": "/media/languages.webp",
       "alt": "Offline language packs in TinyFlow’s Android language picker"
+    },
+    {
+      "title": "Go hands-free",
+      "body": "Hold the floating bubble for a quick reply, or tap once to dictate hands-free. Try both gestures in TinyFlow’s built-in text box.",
+      "image": "/media/main.webp",
+      "alt": "TinyFlow’s Main screen with the floating bubble enabled and a sample note in the dictation box"
+    },
+    {
+      "title": "Make the bubble your own",
+      "body": "Choose where the bubble sits above your keyboard. Adjust its color, size and opacity, and see each change in the live preview.",
+      "image": "/media/appearance.webp",
+      "alt": "TinyFlow’s Appearance screen showing a live preview, color choices and sliders for opacity and size"
     }
   ],
   "statsTitle": "Light on your system",
