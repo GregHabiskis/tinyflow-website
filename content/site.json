@@ -54,8 +54,8 @@
   "statsTitle": "Light on your system",
   "statsNote": "One idle Linux installation, including the tray and AppImage mount. Memory is proportional (PSS); CPU was sampled over 10 seconds. Dictation uses more resources.",
   "stats": [
-    { "value": "5.7 MiB", "label": "RAM at idle" },
-    { "value": "2.7 MiB", "label": "Swap at idle" },
+    { "value": "5.9 MB", "label": "RAM at idle" },
+    { "value": "2.8 MB", "label": "Swap at idle" },
     { "value": "0.0%", "label": "CPU at idle" }
   ],
   "downloadsTitle": "Download TinyFlow",
