@@ -375,6 +375,14 @@ a.download-button--compact { min-height: 2.6rem; padding: .6rem .95rem; font-siz
 }
 .footer-inner ul { display: flex; flex-wrap: wrap; gap: .25rem 1.3rem; }
 .footer-inner li a { display: inline-flex; min-height: 2.75rem; align-items: center; }
+.footer-inner .repo-button { display: none; }
+
+@media (width < 49rem) {
+  .footer-inner { flex-direction: column; gap: .75rem; }
+  .footer-inner ul { justify-content: center; column-gap: clamp(.65rem, 4vw, 1.3rem); }
+  .footer-inner .repo-link { display: none; }
+  .footer-inner .repo-button { display: grid; }
+}
 
 .text-page { max-width: 45rem; min-height: 65vh; margin-inline: auto; padding-block: clamp(3.25rem, 8vw, 6rem); }
 .text-page h1 { font-size: clamp(2.6rem, 6.5vw, 4.6rem); }
