@@ -23,7 +23,7 @@ Stop the regular development server and run `pnpm dev:cms`. Open `/admin/index.h
 - Layout, responsive behavior and the shared component styles live in `src/`.
 - After changing the schema in `tina/config.ts`, run `pnpm dev:cms` and commit the regenerated `tina/tina-lock.json` so TinaCloud can index the same schema.
 
-When publishing a new release, check **all four** asset URLs and system requirements against [the release notes](https://github.com/apowaf/TinyFlow/releases). The links are pinned so a renamed or missing build cannot silently change the download.
+Downloads use GitHub’s `releases/latest/download/<filename>` redirects. Publish all four assets with unchanged filenames on each release marked **Latest**. No site rebuild is needed unless a filename or system requirement changes. Missing assets do not fall back to earlier releases.
 
 ## Deploy a clone
 

@@ -49,10 +49,10 @@
   "downloadsTitle": "Download TinyFlow",
   "downloadsIntro": "Free and open source. No account, subscription or word limit.",
   "downloads": [
-    { "label": "Android", "platform": "android", "detail": "Android 9+ · ARM64 · Persistent bubble on Android 13+", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow.apk" },
-    { "label": "Android Lite", "platform": "android", "detail": "Android 9+ · ARM64 · No accessibility service", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-Lite.apk" },
-    { "label": "Windows", "platform": "windows", "detail": "Windows 10 (1607+) or 11 · x64 · Unsigned installer", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-Setup.exe" },
-    { "label": "Linux", "platform": "linux", "detail": "Niri on Wayland · x86-64 · AppImage", "href": "https://github.com/apowaf/TinyFlow/releases/download/v0.15.0/TinyFlow-x86_64.AppImage" }
+    { "label": "Android", "platform": "android", "detail": "Android 9+ · ARM64 · Persistent bubble on Android 13+", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow.apk" },
+    { "label": "Android Lite", "platform": "android", "detail": "Android 9+ · ARM64 · No accessibility service", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow-Lite.apk" },
+    { "label": "Windows", "platform": "windows", "detail": "Windows 10 (1607+) or 11 · x64 · Unsigned installer", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow-Setup.exe" },
+    { "label": "Linux", "platform": "linux", "detail": "Niri on Wayland · x86-64 · AppImage", "href": "https://github.com/apowaf/TinyFlow/releases/latest/download/TinyFlow-x86_64.AppImage" }
   ],
   "faqTitle": "Frequently asked questions",
   "faqs": [
