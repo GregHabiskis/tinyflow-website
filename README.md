@@ -2,6 +2,8 @@
 
 Static Astro site for [TinyFlow](https://github.com/apowaf/TinyFlow). Public pages are built from Git-tracked JSON. Tailwind CSS and Inter are bundled locally. The site needs no application server, database, or API keys.
 
+![Preview](preview.png)
+
 ## Run locally
 
 Use Node.js 24 and the pnpm version in `package.json`.
